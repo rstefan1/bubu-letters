@@ -12,7 +12,7 @@
 
 import { LIMITS } from './config.js';
 
-const LAST_SENT_KEY = 'scrie-i-lui-bubu:last-sent';
+const LAST_SENT_KEY = 'letters/last-sent';
 
 export class Guard {
   constructor({ trap }) {
