@@ -1,4 +1,4 @@
-// Scrisori pentru Bubu — the entry point: the sheet of paper, the send
+// Scrie-i lui Bubu — the entry point: the sheet of paper, the send
 // button, the envelope and the cards shown after the letter has gone (or
 // has not).
 

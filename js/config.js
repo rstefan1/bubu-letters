@@ -1,4 +1,4 @@
-// Scrisori pentru Bubu — the settings of the site. This is the only file to
+// Scrie-i lui Bubu — the settings of the site. This is the only file to
 // change when the Google Form changes (see "The Google Form" in README.md).
 
 export const FORM = {

@@ -43,7 +43,7 @@ def main():
     handler = functools.partial(NoCacheHandler, directory=str(ROOT))
     with open_server(host, port, handler) as server:
         port = server.server_address[1]
-        print(f'Scrisori pentru Bubu: http://localhost:{port}/  (Ctrl+C to stop)', flush=True)
+        print(f'Scrie-i lui Bubu! http://localhost:{port}/  (Ctrl+C to stop)', flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

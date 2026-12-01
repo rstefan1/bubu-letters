@@ -1,4 +1,4 @@
-# Scrisori pentru Bubu
+# Scrie-i lui Bubu!
 
 A page where children write a letter to Bubu, the plush ladybug. The letter
 is written on a sheet of notebook paper lying on a wooden table, goes into an
@@ -35,7 +35,7 @@ serve.py            local development server
 ## Published in lumea-lui-bubu
 
 The site is published inside [lumea-lui-bubu](../lumea-lui-bubu), in its
-folder `scrisorile-lui-bubu/` (a git submodule; the post office of the
+folder `scrie/` (a git submodule; the post office of the
 village opens it). The “← Lumea lui Bubu” button goes back to the village
 (`../`), so every path in the site must stay relative.
 
@@ -49,7 +49,7 @@ python3 serve.py
 ```
 
 Then open the address it prints: <http://localhost:8000/>, or the next free
-port when 8000 is already taken (e.g. by the server of trenul-lui-bubu). To try it on a phone or tablet in the
+port when 8000 is already taken (e.g. by the server of bubu-in-tren). To try it on a phone or tablet in the
 same Wi-Fi network: `python3 serve.py 8000 0.0.0.0` and open
 `http://<computer IP>:8000/` on the device.
 
