@@ -35,7 +35,7 @@ serve.py            local development server
 ## Published in lumea-lui-bubu
 
 The site is published inside [lumea-lui-bubu](../lumea-lui-bubu), in its
-folder `scrie/` (a git submodule; the post office of the
+folder `letters/` (a git submodule; the post office of the
 village opens it). The “← Lumea lui Bubu” button goes back to the village
 (`../`), so every path in the site must stay relative.
 
