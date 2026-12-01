@@ -4,7 +4,7 @@
 
 import { letters } from './words.js';
 
-const DRAFT_KEY = 'scrisori-pentru-bubu:draft';
+const DRAFT_KEY = 'scrie-i-lui-bubu:draft';
 
 export class Letter {
   constructor({ form, message, name, room, roomFill, roomText }) {
