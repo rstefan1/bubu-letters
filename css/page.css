@@ -46,7 +46,7 @@ body {
   padding: max(var(--gap), env(safe-area-inset-top)) var(--gap) 0;
   text-align: center;
 }
-/* back to the village of Bubu, the same button as in bubu-in-tren:
+/* back to the village of Bubu, the same button as in bubu-train:
    above the title on narrow screens, in the top left corner on wide ones */
 .back {
   display: flex;
